@@ -14,6 +14,7 @@ I am an AI student passionate about building scalable software, mastering core a
 ### 📌 Featured Repositories
 * **html-basics** - Foundational Web development practice with HTML and CSS
 * [**python-fundamentals**](https://github.com/laibaprogrammer/python-fundamentals) - Core python scripts, syntax practice, and foundational logic.
+*  **cpp-workspace** - C++ programming practice covering core logic, conditionals, and loops
 
 ---
 
